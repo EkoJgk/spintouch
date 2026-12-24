@@ -3,10 +3,14 @@
   --teal-1: #249EA0; --teal-2: #008083; --teal-3: #005F60;
   --ink: #0b2526; --paper: #f7fbfb; --muted: #557273; --radius: 18px;
 }
+@font-face { font-family: "Airborne GP"; src: url("airborne-gp.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { font-family: "Inter", system-ui, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
 h1, h2, h3, .logo, .num { font-family: "Outfit", system-ui, sans-serif; }
+.logo, .brand, .ab { font-family: "Airborne GP", "Outfit", system-ui, sans-serif; font-weight: 400; letter-spacing: 0; }
+.brand { display: block; font-size: clamp(2.6rem, 7.5vw, 6.4rem); line-height: 1; margin: 6px 0 22px; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
+.brand span { color: var(--orange-1); }
 
 .nav { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; justify-content: space-between; align-items: center; padding: 16px 5vw; background: rgba(0, 95, 96, 0.72); backdrop-filter: blur(10px); }
 .logo { color: #fff; font-weight: 800; font-size: 1.3rem; text-decoration: none; display: flex; align-items: center; gap: 10px; }
@@ -21,7 +25,7 @@ h1, h2, h3, .logo, .num { font-family: "Outfit", system-ui, sans-serif; }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(100deg, rgba(0,63,64,.92) 0%, rgba(0,95,96,.65) 45%, rgba(253,89,1,.15) 100%); }
 .hero-inner { position: relative; max-width: 760px; }
 .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; color: var(--orange-3); margin-bottom: 18px; }
-.hero h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); line-height: 1.04; font-weight: 800; }
+.hero h1 { font-size: clamp(1.9rem, 4vw, 3.2rem); line-height: 1.08; font-weight: 800; }
 .grad { background: linear-gradient(90deg, var(--orange-1), var(--orange-3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lead { font-size: 1.15rem; margin: 24px 0 34px; color: #d8f0f0; max-width: 600px; }
 .btn { display: inline-block; border: 0; cursor: pointer; background: linear-gradient(90deg, var(--orange-1), var(--orange-2)); color: #fff; font-weight: 600; font-size: 1rem; padding: 14px 26px; border-radius: 999px; text-decoration: none; box-shadow: 0 10px 30px rgba(253,89,1,.35); transition: transform .2s, box-shadow .2s; }
@@ -57,15 +61,6 @@ h1, h2, h3, .logo, .num { font-family: "Outfit", system-ui, sans-serif; }
 .g-arc { fill: none; stroke: var(--orange-1); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 283; stroke-dashoffset: 283; }
 .g-txt { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; color: #fff; font: 800 2.6rem "Outfit"; line-height: 1; }
 .g-txt small { font: 600 .75rem "Inter"; letter-spacing: .12em; text-transform: uppercase; color: var(--orange-3); margin-top: 6px; }
-.results { position: absolute; right: 5vw; top: 110px; width: min(440px, 90vw); background: rgba(255,255,255,.94); border-radius: 20px; padding: 22px 26px; opacity: 0; transform: translateY(20px); transition: opacity .6s, transform .6s; box-shadow: 0 20px 60px rgba(0,0,0,.35); }
-.results.on { opacity: 1; transform: none; }
-.results h3 { color: var(--teal-3); font-size: 1.3rem; margin-bottom: 8px; }
-.r-row { display: grid; grid-template-columns: 1.6fr 1fr 1fr; padding: 7px 0; border-bottom: 1px solid #e3eeee; font-size: .98rem; }
-.r-row span:nth-child(2) { color: #7a8d8e; }
-.r-row b { color: var(--orange-1); font: 800 1.15rem "Outfit"; }
-.r-head { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #7a8d8e; }
-.r-head span:last-child { color: var(--orange-1); }
-.results p { font-size: .75rem; color: #7a8d8e; margin-top: 10px; }
 .progress { position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: #ffffff20; }
 #flightBar { height: 100%; width: 0; background: linear-gradient(90deg, var(--teal-1), var(--orange-1)); }
 
@@ -113,7 +108,6 @@ section.impact, section.team, section.contact { padding: 110px 5vw; }
   .caption h2 { font-size: 1.25rem; }
   .gauge { width: 130px; height: 130px; right: 4vw; top: 90px; }
   .g-txt { font-size: 1.8rem; }
-  .results { top: 80px; right: 4vw; }
   .rpm { font-size: 2.6rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

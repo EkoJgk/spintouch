@@ -6,7 +6,6 @@
   const gauge = document.getElementById("gauge");
   const gaugeNum = document.getElementById("gaugeNum");
   const gaugeArc = document.getElementById("gaugeArc");
-  const results = document.getElementById("results");
   const bar = document.getElementById("flightBar");
 
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -32,7 +31,6 @@
     gauge.classList.toggle("on", p > .42 && p < .66);
     gaugeNum.textContent = Math.round(g * 570);
     gaugeArc.style.strokeDashoffset = 283 * (1 - g);
-    results.classList.toggle("on", p > .84);
   }
 
   let ticking = false;
