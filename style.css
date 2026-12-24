@@ -3,17 +3,17 @@
   --teal-1: #249EA0; --teal-2: #008083; --teal-3: #005F60;
   --ink: #0b2526; --paper: #f7fbfb; --muted: #557273; --radius: 18px;
 }
-@font-face { font-family: "Airborne GP"; src: url("airborne-gp.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body { font-family: "Inter", system-ui, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
 h1, h2, h3, .logo, .num { font-family: "Outfit", system-ui, sans-serif; }
-.logo, .brand, .ab { font-family: "Airborne GP", "Outfit", system-ui, sans-serif; font-weight: 400; letter-spacing: 0; }
-.brand { display: block; font-size: clamp(2.6rem, 7.5vw, 6.4rem); line-height: 1; margin: 6px 0 22px; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
+.logo, .brand { font-family: "Racing Sans One", "Outfit", system-ui, sans-serif; font-weight: 400; letter-spacing: .01em; }
+.ab { font-family: "Oswald", "Outfit", system-ui, sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; display: inline-block; transform: skewX(-16deg); margin-left: .15em; }
+.brand { display: block; font-size: clamp(3rem, 8.5vw, 7rem); line-height: 1; margin: 6px 0 18px; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.35); }
 .brand span { color: var(--orange-1); }
 
 .nav { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; justify-content: space-between; align-items: center; padding: 16px 5vw; background: rgba(0, 95, 96, 0.72); backdrop-filter: blur(10px); }
-.logo { color: #fff; font-weight: 800; font-size: 1.3rem; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.logo { color: #fff; font-size: 1.6rem; text-decoration: none; display: flex; align-items: center; gap: 10px; }
 .logo-dot { width: 16px; height: 16px; border-radius: 50%; background: conic-gradient(var(--orange-1), var(--orange-3), var(--orange-1)); animation: spin 2s linear infinite; }
 .nav nav { display: flex; gap: 26px; align-items: center; }
 .nav nav a { color: #e6f5f5; text-decoration: none; font-weight: 500; font-size: .95rem; }
