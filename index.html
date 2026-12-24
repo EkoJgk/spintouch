@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpinTouch by Team SkyLume</title>
+  <meta name="description" content="SpinTouch spins an airliner's main wheels up before touchdown, cutting tyre heat, wear and runway rubber. A Conrad Challenge project by Team SkyLume.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a href="#top" class="logo"><span class="logo-dot"></span>SpinTouch</a>
+    <nav>
+      <a href="#story">The device</a>
+      <a href="#impact">Impact</a>
+      <a href="#team">Team</a>
+      <a href="#contact" class="nav-cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Team SkyLume · Conrad Challenge 2026–27 · Aerospace &amp; Aviation</p>
+      <h1>Wheels that are<br><span class="grad">already spinning</span><br>when they touch down.</h1>
+      <p class="lead">Every landing, still wheels hit the runway at over 200 km/h and skid. That skid burns rubber, wears tyres out and coats runways. SpinTouch fixes the cause.</p>
+      <a href="#story" class="btn">Scroll to see how it works</a>
+    </div>
+    <div class="scroll-hint"><span></span></div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="stage">
+      <svg id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" aria-label="Animated SpinTouch story"></svg>
+      <div class="caption" id="caption">
+        <p class="cap-step" id="capStep"></p>
+        <h2 id="capTitle"></h2>
+        <p id="capText"></p>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+    </div>
+  </section>
+
+  <section class="impact" id="impact">
+    <h2 class="section-title">What a smoother touchdown means</h2>
+    <div class="stats">
+      <div class="stat"><span class="num" data-to="75">0</span><span class="unit">%</span><p>less touchdown heat when a wheel is pre-spun to half speed (our physics model)</p></div>
+      <div class="stat"><span class="num" data-to="193">0</span><span class="unit">°C</span><p>peak tread temperature at 50% prespin, down from about 307°C (University of Sussex simulations)</p></div>
+      <div class="stat"><span class="num" data-to="80000">0</span><span class="unit"></span><p>A320 and 737 main wheels that could be retrofitted</p></div>
+      <div class="stat"><span class="num" data-to="1.5" data-dec="1">0</span><span class="unit">kW</span><p>motor power per wheel, about the size of an electric bike motor</p></div>
+    </div>
+    <p class="note">Figures come from published research and our own model. Our treadmill test rig is being built to produce physical test data.</p>
+  </section>
+
+  <section class="team" id="team">
+    <h2 class="section-title">Team SkyLume</h2>
+    <p class="section-sub">Three Sixth Form students at Shrewsbury School, from Georgia, Pakistan and Hong Kong.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="avatar" style="--c1:#FD5901;--c2:#FAAB36">E</div>
+        <h3>Ekko</h3>
+        <p class="role">Team leader · Lead engineer · Business strategist</p>
+        <p>Leads the engineering and the business plan, and sketches our design iterations.</p>
+      </article>
+      <article class="card">
+        <div class="avatar" style="--c1:#249EA0;--c2:#005F60">F</div>
+        <h3>Fatima</h3>
+        <p class="role">Research lead · Pitch lead · Presentation design</p>
+        <p>Turns complex studies into clear decisions and leads how we present SpinTouch.</p>
+      </article>
+      <article class="card">
+        <div class="avatar" style="--c1:#F78104;--c2:#008083">E</div>
+        <h3>Ethan</h3>
+        <p class="role">Lead CAD designer · Financial analyst</p>
+        <p>Models the test rig and the full size concept in Fusion 360 and runs our numbers.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Work with us</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="contact">Contact us</button>
+      <button class="tab" data-tab="partner">Partner with us</button>
+      <button class="tab" data-tab="join">Join us</button>
+    </div>
+    <div class="tab-intro" id="tabIntro">Questions about SpinTouch? We would love to hear from you.</div>
+
+    <!-- Replace YOUR_FORM_ID with your Formspree form id -->
+    <form class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="hidden" name="type" id="formType" value="Contact">
+      <label>Name<input type="text" name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label id="orgLabel" class="hidden">Organisation<input type="text" name="organisation"></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn">Send message</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>SpinTouch is a student concept by Team SkyLume for the Conrad Challenge. Not a certified aircraft product.</p>
+    <p>&copy; 2027 Team SkyLume</p>
+  </footer>
+
+  <script src="story.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
