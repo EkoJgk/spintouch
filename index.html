@@ -19,12 +19,13 @@
 <body>
 
   <header class="nav">
-    <a href="#top" class="logo"><span class="logo-dot"></span>SpinTouch</a>
+    <a href="index.html" class="logo"><span class="logo-dot"></span>SpinTouch</a>
     <nav>
-      <a href="#device">The device</a>
-      <a href="#flight">The landing</a>
-      <a href="#team">Team</a>
-      <a href="#contact" class="nav-cta">Get in touch</a>
+      <a href="index.html" class="active">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="research.html">Research</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html" class="nav-cta">Get in touch</a>
     </nav>
   </header>
 
@@ -36,9 +37,25 @@
       <p class="brand" aria-label="SpinTouch">Spin<span>Touch</span></p>
       <h1>Wheels that are<br><span class="grad">already spinning</span><br>when they touch down.</h1>
       <p class="lead">Every landing, still wheels hit the runway at over 200 km/h and skid. That skid burns rubber, wears tyres out and coats runways. SpinTouch fixes the cause.</p>
-      <a href="#device" class="btn">Scroll to see how it works</a>
+      <a href="#story" class="btn">Scroll to see how it works</a>
     </div>
     <div class="scroll-hint"><span></span></div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="story-text">
+      <h2 class="big">Every landing leaves a little rubber behind.</h2>
+      <p>Watch a plane touch down in slow motion and you'll see a puff of white smoke at the wheels. That smoke is burning rubber. The wheels hang still for the whole flight, so at touchdown the tyre meets a runway moving at over 200 km/h and skids until friction drags it up to speed.</p>
+      <p>That split-second skid heats the tread to around 300°C, wears tyres out within a few hundred landings and leaves black rubber on runways that airports have to scrub off.</p>
+      <p class="ask">We kept coming back to one question. Why not spin the wheels before they land?</p>
+    </div>
+    <figure class="story-media"><img src="media/touchdown-today.jpg" alt="3D render of a main landing gear touching down with a cloud of tyre smoke" loading="lazy"><figcaption>3D render: a still wheel skidding at touchdown, in slow motion</figcaption></figure>
+  </section>
+
+  <section class="story story-2">
+    <h2 class="big">So we're building <span class="grad">SpinTouch</span>.</h2>
+    <p>A small electric motor inside each main wheel spins it up on approach, so the tyre touches down already rolling. Less skid means less heat, less wear and less rubber, on every single landing. Safety comes first. If anything ever fails, the plane simply lands the way it does today.</p>
+    <p class="scroll-note">Scroll on to take it apart.</p>
   </section>
 
   <section class="device" id="device">
@@ -78,8 +95,19 @@
     </div>
   </section>
 
+  <section class="who">
+    <h2 class="big">An overlooked problem. A big impact.</h2>
+    <div class="who-grid">
+      <article class="who-card reveal"><div class="who-icon"><svg viewBox="0 0 48 48"><path d="M4 28l16-4 8-16 4 1-4 14 12-3 4 3-14 6-4 12-4 1 1-12-15 2z"/></svg></div><h3>Short-haul and cargo airlines</h3><p>They land several times a day and wear tyres out fastest. Longer tread life means fewer tyre changes and a lower cost per landing.</p></article>
+      <article class="who-card reveal"><div class="who-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="9"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.6 10.6l4.2 4.2M33.2 33.2l4.2 4.2M10.6 37.4l4.2-4.2M33.2 14.8l4.2-4.2"/></svg></div><h3>Tyre makers</h3><p>They often lease tyres to airlines and charge per landing, so a tyre that lasts longer earns more.</p></article>
+      <article class="who-card reveal"><div class="who-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M9.9 9.9l5 5M33.1 33.1l5 5M9.9 38.1l5-5M33.1 14.9l5-5"/></svg></div><h3>Wheel and brake suppliers</h3><p>They already design and certify landing gear, and they are the partners who could build SpinTouch into their products.</p></article>
+      <article class="who-card reveal"><div class="who-icon"><svg viewBox="0 0 48 48"><path d="M8 44L18 4h12l10 40z"/><path d="M24 10v6M24 22v6M24 34v6"/></svg></div><h3>Airports</h3><p>Better grip in the wet and fewer runway closures for rubber removal.</p></article>
+      <article class="who-card reveal"><div class="who-icon"><svg viewBox="0 0 48 48"><path d="M6 22L24 8l18 14v20H6z"/><path d="M19 42V30h10v12"/></svg></div><h3>People living near airports</h3><p>Less rubber smoke in the air, and fewer particles washing into drains and rivers.</p></article>
+    </div>
+  </section>
+
   <section class="impact" id="impact">
-    <h2 class="section-title">What a smoother touchdown means</h2>
+    <h2 class="section-title">The numbers so far</h2>
     <div class="stats">
       <div class="stat"><span class="num" data-to="75">0</span><span class="unit">%</span><p>less touchdown heat when a wheel is pre-spun to half speed (our physics model)</p></div>
       <div class="stat"><span class="num" data-to="193">0</span><span class="unit">°C</span><p>peak tread temperature at 50% prespin, down from about 307°C (University of Sussex simulations)</p></div>
@@ -89,53 +117,14 @@
     <p class="note">Figures come from published research and our own model. Our treadmill test rig is being built to produce physical test data.</p>
   </section>
 
-  <section class="team" id="team">
-    <h2 class="section-title">Team <span class="ab">SkyLume</span></h2>
-    <p class="section-sub">Three Sixth Form students at Shrewsbury School, from Georgia, Pakistan and Hong Kong.</p>
-    <div class="cards">
-      <!-- To add a photo later: put e.g. ekko.jpg in the repo, then replace the letter inside the avatar with <img src="ekko.jpg" alt="Elene Jgarkava"> -->
-      <article class="card">
-        <div class="avatar" style="--c1:#FD5901;--c2:#FAAB36">E</div>
-        <h3>Elene Jgarkava</h3>
-        <p class="role">Team leader · Lead CAD designer · Engineer · Business strategist</p>
-        <p>Keeps the team moving and turns our sketches into Fusion 360 models, from the test rig to the full size kit. Also shapes how SpinTouch could become a real business.</p>
-      </article>
-      <article class="card">
-        <div class="avatar" style="--c1:#249EA0;--c2:#005F60">F</div>
-        <h3>Fatima Ijaz</h3>
-        <p class="role">Research lead · Financial analyst</p>
-        <p>Digs through the research papers to find the numbers we stand on, then works out what SpinTouch costs to build and what it could save an airline.</p>
-      </article>
-      <article class="card">
-        <div class="avatar" style="--c1:#F78104;--c2:#008083">E</div>
-        <h3>Ethan Lau</h3>
-        <p class="role">Pitch lead · Presentation design</p>
-        <p>Takes everything we have built and found and turns it into a story people remember, from the slides to how we present on the day.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2 class="section-title">Work with us</h2>
-    <div class="tabs" role="tablist">
-      <button class="tab active" data-tab="contact">Contact us</button>
-      <button class="tab" data-tab="partner">Partner with us</button>
-      <button class="tab" data-tab="join">Join us</button>
-    </div>
-    <div class="tab-intro" id="tabIntro">Questions about SpinTouch? We would love to hear from you.</div>
-        <form class="form" action="https://formspree.io/f/meakvgqa" method="POST">
-      <input type="hidden" name="type" id="formType" value="Contact">
-      <label>Name<input type="text" name="name" required></label>
-      <label>Email<input type="email" name="email" required></label>
-      <label id="orgLabel" class="hidden">Organisation<input type="text" name="organisation"></label>
-      <label>Message<textarea name="message" rows="5" required></textarea></label>
-      <button type="submit" class="btn">Send message</button>
-      <p class="form-status" id="formStatus" role="status"></p>
-    </form>
+  <section class="next-band">
+    <a class="next-card" href="how-it-works.html"><span>How it works</span><p>Every part, and one landing step by step.</p></a>
+    <a class="next-card" href="research.html"><span>Research</span><p>The studies behind it, and our own model.</p></a>
+    <a class="next-card" href="team.html"><span>The team</span><p>Three students, one question.</p></a>
   </section>
 
   <footer class="footer">
-    <p>SpinTouch is a student concept by Team SkyLume for the Conrad Challenge. Not a certified aircraft product. The device is shown as a 3D render of our concept design.</p>
+    <p>SpinTouch is a student concept by Team SkyLume for the Conrad Challenge. Not a certified aircraft product. All images of the device and aircraft are 3D renders of our concept design.</p>
     <p class="credits">Photos from Wikimedia Commons, used for illustration only (airlines shown are not connected with SpinTouch):
       hero, <a href="https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-700_N908WN_on_final_approach_to_Runway_27_at_Boston_during_sunset_2.jpg">4300streetcar</a>, CC BY 4.0 ·
       take-off, approach and touchdown, <a href="https://commons.wikimedia.org/wiki/File:D-ABNL_Eurowings_Airbus_A320-214,_landing_on_Schiphol_(EHAM-AMS)_runway_18R_pic1.JPG">Alf van Beem</a>, public domain ·

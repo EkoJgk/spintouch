@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | SpinTouch</title>
+  <meta name="description" content="The research behind SpinTouch and our own model, 3D concept and test rig.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=Inter:wght@400;500;600&family=Racing+Sans+One&family=Oswald:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner">
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-dot"></span>SpinTouch</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="research.html" class="active">Research</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html" class="nav-cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <p class="eyebrow">Research</p>
+    <h1>Built on published research, tested by us.</h1>
+    <p class="lead">We started with the studies, then built our own model, a full-size 3D concept and a test rig to check the idea for ourselves.</p>
+  </section>
+
+  <section class="sources">
+    <h2 class="big small">The research behind SpinTouch</h2>
+    <div class="src-grid">
+      <a class="src reveal" href="https://sro.sussex.ac.uk/id/eprint/64936/" target="_blank" rel="noopener"><span class="src-who">Alroqi, Wang and Yong (2017)</span><span class="src-title">Aircraft tire temperature at touchdown with wheel prerotation. <em>Journal of Aircraft</em> 54(3), 926 to 938.</span><span class="src-why">The core study. Pre-spinning a Boeing 747 main wheel to half speed cut peak tread temperature from about 307°C to 193°C.</span><span class="src-go">Read the source &rarr;</span></a>
+      <a class="src reveal" href="https://link.springer.com/article/10.1007/s13272-023-00652-3" target="_blank" rel="noopener"><span class="src-who">CEAS Aeronautical Journal (2023)</span><span class="src-title">Temperature elevation of aircraft tyre surface at touchdown with pre-rotations.</span><span class="src-why">Recent research on tyre surface temperature with pre-rotation. It notes the Cessna 550 is the only aircraft in service with a pre-rotation system.</span><span class="src-go">Read the source &rarr;</span></a>
+      <a class="src reveal" href="https://jalopnik.com/why-airplane-tires-last-less-than-500-landings-1851282309" target="_blank" rel="noopener"><span class="src-who">Jalopnik, Air Canada figures</span><span class="src-title">Why airplane tires last less than 500 landings.</span><span class="src-why">Main gear tyres last only 300 to 450 landings, and airlines often lease them per landing.</span><span class="src-go">Read the source &rarr;</span></a>
+      <a class="src reveal" href="https://trid.trb.org/view/310483" target="_blank" rel="noopener"><span class="src-who">Transportation Research Board</span><span class="src-title">Runway rubber removal.</span><span class="src-why">Rubber left in the touchdown zone reduces grip and has to be removed, closing runways while it is done.</span><span class="src-go">Read the source &rarr;</span></a>
+    </div>
+  </section>
+
+  <section class="work">
+    <h2 class="big small">Our own work</h2>
+    <div class="work-row reveal">
+      <div class="work-text"><span class="step-n">Physics model</span><h3>Halve the speed gap, quarter the heat.</h3><p>Our Python model of an A320 main wheel landing at 135 knots predicts about 176 kJ of heat in the tyre today, 44 kJ with the wheel pre-spun to half speed and 7 kJ at 80%. That is 75% and 96% less, matching the trend in the Sussex simulations. The skid itself shrinks from about 4.8 m to 1.7 m.</p></div>
+      <div class="work-media chart-box"><svg class="chart" viewBox="0 0 640 320" role="img" aria-label="Heat in the tyre at touchdown falls from about 176 kJ with no prespin to 44 kJ at 50% and 7 kJ at 80%">
+        <g class="grid"><line x1="60" x2="580" y1="260.0" y2="260.0"/><text x="50" y="264.0">0</text><line x1="60" x2="580" y1="205.0" y2="205.0"/><text x="50" y="209.0">45</text><line x1="60" x2="580" y1="150.0" y2="150.0"/><text x="50" y="154.0">90</text><line x1="60" x2="580" y1="95.0" y2="95.0"/><text x="50" y="99.0">135</text><line x1="60" x2="580" y1="40.0" y2="40.0"/><text x="50" y="44.0">180</text></g>
+        <g class="xax"><text x="60" y="285">0%</text><text x="190" y="285">25%</text><text x="320" y="285">50%</text><text x="450" y="285">75%</text><text x="580" y="285">100%</text></g>
+        <text class="axl" x="320" y="312">Prespin before touchdown</text><text class="axl" x="14" y="150" transform="rotate(-90 14 150)">Heat (kJ)</text>
+        <polyline points="60.0,44.9 70.4,53.4 80.8,61.8 91.2,69.9 101.6,77.9 112.0,85.8 122.4,93.4 132.8,100.9 143.2,108.2 153.6,115.4 164.0,122.3 174.4,129.1 184.8,135.8 195.2,142.2 205.6,148.5 216.0,154.6 226.4,160.5 236.8,166.3 247.2,171.9 257.6,177.3 268.0,182.6 278.4,187.6 288.8,192.5 299.2,197.3 309.6,201.8 320.0,206.2 330.4,210.4 340.8,214.5 351.2,218.4 361.6,222.1 372.0,225.6 382.4,228.9 392.8,232.1 403.2,235.1 413.6,238.0 424.0,240.6 434.4,243.1 444.8,245.5 455.2,247.6 465.6,249.6 476.0,251.4 486.4,253.0 496.8,254.5 507.2,255.8 517.6,256.9 528.0,257.8 538.4,258.6 548.8,259.2 559.2,259.7 569.6,259.9 580.0,260.0"/>
+        <circle cx="60.0" cy="44.9" r="6"/><text class="pl" x="72.0" y="34.9">176 kJ</text><circle cx="320.0" cy="206.2" r="6"/><text class="pl" x="332.0" y="196.2">44 kJ</text><circle cx="476.0" cy="251.4" r="6"/><text class="pl" x="488.0" y="241.4">7 kJ</text>
+      </svg><p class="chart-note">Our model, A320 main wheel</p></div>
+    </div>
+    <div class="work-row flip reveal">
+      <div class="work-text"><span class="step-n">3D concept</span><h3>A full-size kit, modelled part by part.</h3><p>We modelled the complete kit for an A320 main wheel in Fusion 360, including every part, the controller and the wiring through the hollow axle. It showed us how everything fits, and gave us a first weight estimate that we are now working to reduce.</p></div>
+      <figure class="work-media"><img src="media/kit.jpg" alt="3D render of the assembled SpinTouch kit" loading="lazy"></figure>
+    </div>
+    <div class="work-row reveal">
+      <div class="work-text"><span class="step-n">Simulation</span><h3>A landing simulator to test ideas fast.</h3><p>Our interactive landing simulator lets us change the prespin, the landing speed and the wheel, and see the skid, heat and motor power straight away. It is how we sized the motor at 1.5 to 2.6 kW per wheel.</p></div>
+      <div class="work-media stat-strip"><div><b>1.5 to 2.6 kW</b><span>motor power per wheel, A320 to 747</span></div><div><b>25 to 41 N·m</b><span>torque to spin the wheel up</span></div><div><b>About 60 s</b><span>to reach half speed on approach</span></div></div>
+    </div>
+    <div class="work-row flip reveal">
+      <div class="work-text"><span class="step-n">Test rig</span><h3>Proving it on a treadmill runway.</h3><p>A treadmill stands in for the runway. A rubber wheel with a steel flywheel is spun up by an Arduino-controlled motor through a one-way bearing, then dropped onto the belt. We log wheel speed and tread temperature on every drop, and compare no prespin with 50% and 70%.</p></div>
+      <div class="work-media rig-box"><span>Test rig photos coming soon</span></div>
+    </div>
+  </section>
+
+  <section class="next-steps">
+    <h2 class="big small">What's next</h2>
+    <ol class="next-list">
+      <li>Build and run the test rig, and compare the results with our model.</li>
+      <li>Build a full-size wheel prototype and test it on a laboratory drum.</li>
+      <li>Get feedback from researchers, a tyre maker and an airline engineer.</li>
+    </ol>
+  </section>
+
+  <footer class="footer">
+    <p>SpinTouch is a student concept by Team SkyLume for the Conrad Challenge. Not a certified aircraft product. All images of the device and aircraft are 3D renders of our concept design.</p>
+
+    <p>&copy; 2027 Team SkyLume</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

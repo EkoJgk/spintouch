@@ -25,8 +25,8 @@ const revealObs = new IntersectionObserver(entries => {
 document.querySelectorAll(".reveal").forEach(e => revealObs.observe(e));
 
 const intros = {
-  contact: ["Contact", "Questions about SpinTouch? We would love to hear from you."],
-  partner: ["Partnership", "Airlines, tyre makers, wheel and brake suppliers, universities: tell us how we could work together."],
+  contact: ["Contact", "Got a question about SpinTouch? We would love to hear from you."],
+  partner: ["Partnership", "Airlines, tyre makers, wheel and brake suppliers, universities and sponsors: tell us how we could work together."],
   join: ["Join", "Students and mentors who want to help build and test SpinTouch, tell us what you would bring."]
 };
 document.querySelectorAll(".tab").forEach(tab => {

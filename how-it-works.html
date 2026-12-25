@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How SpinTouch works | Team SkyLume</title>
+  <meta name="description" content="How the SpinTouch wheel pre-spin kit works, part by part and through one landing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=Inter:wght@400;500;600&family=Racing+Sans+One&family=Oswald:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner">
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-dot"></span>SpinTouch</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html" class="active">How it works</a>
+      <a href="research.html">Research</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html" class="nav-cta">Get in touch</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <p class="eyebrow">How it works</p>
+    <h1>A motor kit that fits inside the wheel.</h1>
+    <p class="lead">SpinTouch fits on the outboard side of each main wheel, away from the hot brake, so the brake stays exactly as it is.</p>
+  </section>
+
+  <section class="parts">
+    <figure class="parts-media"><img src="media/cutaway.jpg" alt="3D render of the SpinTouch kit inside a cut-away aircraft wheel" loading="lazy"><figcaption>3D render of our concept, with the tyre cut away</figcaption></figure>
+    <div>
+      <h2 class="big small">Seven parts, one job.</h2>
+      <ol class="part-list">
+        <li><span class="pn">01</span><div><h3>Carrier plate</h3><p>A fixed aluminium plate bolted to the axle end. It never turns, and gives the motor something solid to push against.</p></div></li>
+        <li><span class="pn">02</span><div><h3>Stator and copper coils</h3><p>The still half of the motor. Switching current through the coils makes a magnetic field that turns.</p></div></li>
+        <li><span class="pn">03</span><div><h3>Rotor and magnets</h3><p>A ring of permanent magnets pulled round by that field. A wide ring gives more torque, so no gearbox is needed.</p></div></li>
+        <li><span class="pn">04</span><div><h3>One-way clutch</h3><p>Lets the motor speed the wheel up but never slow it down. At touchdown it simply lets go.</p></div></li>
+        <li><span class="pn">05</span><div><h3>Tone ring and speed sensor</h3><p>A toothed ring on the wheel and a sensor that counts the teeth, so the controller knows the real wheel speed.</p></div></li>
+        <li><span class="pn">06</span><div><h3>Sealed cover</h3><p>Keeps out water, ice, de-icing fluid and grit, and makes the kit easy to spot during inspections.</p></div></li>
+        <li><span class="pn">07</span><div><h3>Controller</h3><p>A sealed box on the landing gear leg that runs our software and powers the motor.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="steps">
+    <h2 class="big">One landing, step by step.</h2>
+    <div class="step-list">
+      <article class="step reveal">
+        <video src="media/step1-gear.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D render: Gear down"></video>
+        <div class="step-text"><span class="step-n">Step 1</span><h3>Gear down</h3><p>The pilots lower the landing gear as normal, and SpinTouch wakes up. There is nothing extra for them to do.</p></div>
+      </article>
+      <article class="step reveal">
+        <video src="media/step2-check.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D render: Self-check"></video>
+        <div class="step-text"><span class="step-n">Step 2</span><h3>Self-check</h3><p>The controller checks its sensors, power and motor. If anything is wrong, it simply stays off.</p></div>
+      </article>
+      <article class="step reveal">
+        <video src="media/step3-spinup.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D render: Spin-up"></video>
+        <div class="step-text"><span class="step-n">Step 3</span><h3>Spin-up</h3><p>It reads the aircraft's groundspeed and spins each main wheel up to between half and four fifths of it.</p></div>
+      </article>
+      <article class="step reveal">
+        <video src="media/step4-touchdown.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D render: Touchdown"></video>
+        <div class="step-text"><span class="step-n">Step 4</span><h3>Touchdown</h3><p>The wheel is already turning, so the runway only has a small speed gap to close. Just a wisp of smoke.</p></div>
+      </article>
+      <article class="step reveal">
+        <video src="media/step5-clutch.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D render: The clutch lets go"></video>
+        <div class="step-text"><span class="step-n">Step 5</span><h3>The clutch lets go</h3><p>As soon as the runway turns the wheel faster than the motor, the one-way clutch freewheels.</p></div>
+      </article>
+      <article class="step reveal">
+        <video src="media/step6-rollout.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D render: Motor off"></video>
+        <div class="step-text"><span class="step-n">Step 6</span><h3>Motor off</h3><p>The motor switches off, and the wheels and brakes work exactly as they do today.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="safe">
+    <h2 class="big">Safe by design.</h2>
+    <div class="safe-grid">
+      <div class="safe-card reveal"><h3>Help, never hinder</h3><p>The one-way clutch means the motor can push the wheel forwards but can never hold it back.</p></div>
+      <div class="safe-card reveal"><h3>Fails to off</h3><p>If the motor or controller fails, the clutch simply freewheels and the aircraft lands exactly as it does today.</p></div>
+      <div class="safe-card reveal"><h3>Brake untouched</h3><p>The kit sits on the other side of the wheel from the brake, so one of the most safety-critical parts of the aircraft stays the same.</p></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>SpinTouch is a student concept by Team SkyLume for the Conrad Challenge. Not a certified aircraft product. All images of the device and aircraft are 3D renders of our concept design.</p>
+
+    <p>&copy; 2027 Team SkyLume</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SpinTouch</title>
+  <meta name="description" content="Contact Team SkyLume about SpinTouch, partnerships or joining the team.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=Inter:wght@400;500;600&family=Racing+Sans+One&family=Oswald:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner">
+
+  <header class="nav">
+    <a href="index.html" class="logo"><span class="logo-dot"></span>SpinTouch</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="research.html">Research</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html" class="nav-cta active">Get in touch</a>
+    </nav>
+  </header>
+
+  <section class="page-head">
+    <p class="eyebrow">Get in touch</p>
+    <h1>Work with us.</h1>
+    <p class="lead">Airlines, engineers, researchers, sponsors and students: we'd love to hear from you.</p>
+  </section>
+  <section class="contact">
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="contact">Contact us</button>
+      <button class="tab" data-tab="partner">Partner with us</button>
+      <button class="tab" data-tab="join">Join us</button>
+    </div>
+    <div class="tab-intro" id="tabIntro">Got a question about SpinTouch? We would love to hear from you.</div>
+        <form class="form" action="https://formspree.io/f/meakvgqa" method="POST">
+      <input type="hidden" name="type" id="formType" value="Contact">
+      <label>Name<input type="text" name="name" required></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label id="orgLabel" class="hidden">Organisation<input type="text" name="organisation"></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn">Send message</button>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>SpinTouch is a student concept by Team SkyLume for the Conrad Challenge. Not a certified aircraft product. All images of the device and aircraft are 3D renders of our concept design.</p>
+
+    <p>&copy; 2027 Team SkyLume</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
