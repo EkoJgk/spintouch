@@ -92,6 +92,7 @@ section.impact, section.team, section.contact { padding: 110px 5vw; }
 .form label { display: grid; gap: 6px; font-weight: 500; }
 .form input, .form textarea { font: inherit; padding: 12px 14px; border-radius: 12px; border: 0; background: #ffffffee; }
 .form input:focus, .form textarea:focus { outline: 3px solid var(--orange-3); }
+.form-status { min-height: 1.4em; color: #fff; font-weight: 600; }
 .hidden { display: none !important; }
 .footer { background: var(--ink); color: #9fbcbc; text-align: center; padding: 30px 5vw; font-size: .85rem; display: grid; gap: 6px; }
 .credits { font-size: .75rem; }

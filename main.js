@@ -39,3 +39,21 @@ document.querySelectorAll(".tab").forEach(tab => {
     document.getElementById("orgLabel").classList.toggle("hidden", tab.dataset.tab !== "partner");
   });
 });
+
+
+/* Contact form: send with Formspree without leaving the page */
+const form = document.querySelector(".form");
+const statusEl = document.getElementById("formStatus");
+if (form && statusEl) {
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const btn = form.querySelector("button[type=submit]");
+    btn.disabled = true; statusEl.textContent = "Sending...";
+    try {
+      const res = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+      if (res.ok) { form.reset(); statusEl.textContent = "Thank you! Your message has been sent. We will get back to you soon."; }
+      else { statusEl.textContent = "Sorry, something went wrong. Please try again."; }
+    } catch (err) { statusEl.textContent = "Sorry, something went wrong. Please check your connection and try again."; }
+    btn.disabled = false;
+  });
+}
